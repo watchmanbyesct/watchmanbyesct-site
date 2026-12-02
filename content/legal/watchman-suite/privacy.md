@@ -1,10 +1,10 @@
 # Watchman Suite Privacy Policy
 
-Effective Date: September 13, 2026  
+Effective Date: December 2, 2026  
 Product: Watchman Suite  
 Owner: ESCT Holding Inc.  
 Repository: watchmanbyesct/the-new-watchman-suite  
-Version: watchman-suite-privacy-v1.1
+Version: watchman-suite-privacy-v1.2
 
 ## 1. Purpose
 
@@ -17,7 +17,7 @@ Watchman Suite is a multi-tenant security operations suite.
 Depending on configuration and enabled features, Watchman Suite may collect or process the following categories of information:
 
 1. Account information, including name, email address, phone number, user role, tenant organization, login identifiers, account status, and profile settings.
-2. Operational or product data, including tenant profiles, client records, sites, posts, schedules, shifts, guard activity, incident reports, DARs, patrol events, location recorded only while the Watchman Operations app is open if the user allows it, media attachments the user chooses to add, audit logs, notifications, billing-support data, compliance records, and administrator settings.
+2. Operational or product data, including tenant profiles, client records, sites, posts, schedules, shifts, guard activity, incident reports, DARs, patrol events, location as described for the Watchman Operations iOS and Android apps below, media attachments the user chooses to add, audit logs, notifications, billing-support data, compliance records, and administrator settings.
 3. Device and usage information, including IP address, browser type, device type, operating system, mobile app version, session activity, feature usage, and error or crash logs.
 4. Security and audit data, including login events, permission changes, administrative actions, access attempts, system alerts, and investigation records.
 5. Support information, including messages, screenshots, files, and communications submitted for troubleshooting, training, billing, onboarding, or customer service.
@@ -30,6 +30,22 @@ This section describes the Watchman Operations iOS app listed on the App Store a
 **Precise and coarse location.** If you choose Allow While Using the App, the app may collect precise or coarse location only while the app is open. An example is stamping a clock-in at a front gate, or showing a map on screen while you are using the app. The app does not collect location in the background, after you leave the app, or when the app is closed. Location is not required to open the app, clock in, file a report, or use other features. If Location Services are off, or you deny the prompt, the app still works.
 
 **Camera, microphone, and photos or videos.** These are collected only if you choose to take or attach a photo or video, for example a photo of a damaged gate or a short clip of a gate alarm for an incident report or daily activity report. A report can be saved without a photo, video, or audio. These are not required for the app to function.
+
+**User ID and device ID.** The app collects your user ID and a device identifier to sign you in, register the device, and deliver notifications you allow.
+
+**Product interaction.** The app may record operational events such as sync activity so the service can run. This is not used for advertising and is not used to track you across other companies' apps or websites.
+
+The app does not sell this data.
+
+### Watchman Operations Android app
+
+This section describes the Watchman Operations Android app on Google Play as Watchman by ESCT. It matches that app binary. Location, camera, microphone, and photos are not required for the app to function. If location is off, or you deny the prompt, clock-in still succeeds, the site geofence is skipped, and the rest of the app still works.
+
+**Precise and coarse location while the app is open.** If you allow location, the app may collect precise or coarse location while the app is open and you are clocked in, to check that you are at the assigned site. An example is stamping a clock-in at a front gate.
+
+**Background location during an open shift.** If your organization turns on duty location and you allow location all the time, the Android app may keep collecting location after you leave the app or the screen turns off, for that open shift only. Collection starts after clock-in. It stops when you clock out, even if you stay signed in. It also stops when you sign out, including when a shift is still open. The app does not collect location while you are signed out, and it does not collect location while you are signed in but off duty. While this collection is on, Android shows a notification titled "Watchman Active-Duty Location."
+
+**Camera, microphone, and photos or videos.** These are collected only if you choose to take or attach a photo or video, for example a photo of a damaged gate or a short clip of a gate alarm for an incident report or daily activity report. A report can be saved without a photo, video, or audio.
 
 **User ID and device ID.** The app collects your user ID and a device identifier to sign you in, register the device, and deliver notifications you allow.
 
@@ -119,7 +135,7 @@ Security: security@watchmanbyesct.com
 1. Create a public route for this document at `/legal/watchman-suite/privacy` or `/privacy/watchman-suite`.
 2. Add footer links to Privacy Policy, Terms of Service, and EULA on public product pages, login pages, install screens, and account settings.
 3. Store this document as `privacy.md` in `legal/watchman-suite/privacy.md` or the product repository equivalent.
-4. Display the version `watchman-suite-privacy-v1.1` and effective date in the UI.
+4. Display the version `watchman-suite-privacy-v1.2` and effective date in the UI.
 5. Require users to accept the current Privacy Policy before account activation, first login, tenant onboarding, mobile/PWA installation, and any material change in legal terms or data use.
 6. Record acceptance in a `legal_acceptances` table with user ID, tenant ID, product name, policy version, accepted timestamp, IP address, user agent, and acceptance source.
 7. Do not overwrite prior acceptance records. Create a new record for each version acceptance.
