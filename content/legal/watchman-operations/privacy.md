@@ -1,10 +1,10 @@
 # Watchman Operations Privacy Policy
 
-Effective Date: June 24, 2026  
+Effective Date: December 26, 2026  
 Product: Watchman Operations  
 Owner: ESCT Holding Inc.  
 Repository: watchmanbyesct/esct-watchman-operations  
-Version: watchman-operations-privacy-v1.0
+Version: watchman-operations-privacy-v1.1
 
 ## 1. Purpose
 
@@ -23,6 +23,47 @@ Depending on configuration and enabled features, Watchman Operations may collect
 5. Support information, including messages, screenshots, files, and communications submitted for troubleshooting, training, billing, onboarding, or customer service.
 6. Payment or billing references if payment, subscription, enrollment, or invoicing features are enabled. Full payment card details should be handled by authorized payment processors and should not be stored by Watchman Operations unless explicitly approved through a secure payment architecture.
 
+### Location information
+
+Watchman Operations may collect precise or approximate device location when you grant the corresponding Android or iOS permission.
+
+Location is used to:
+
+- Verify assigned-site presence at clock-in and clock-out when your organization requires it.
+- Record Active-Duty Location during an accepted clocked-in security assignment.
+- Support officer safety and supervisor operational review.
+
+### Active-duty collection boundaries
+
+- Login alone does not start continuous location collection.
+- Opening Watchman alone does not start continuous location collection.
+- Background location authorization does not authorize off-duty tracking.
+- Collection starts only after an accepted server clock-in, or after a queued clock-in is accepted and creates an open time entry.
+- Collection stops when you clock out, including an offline clock-out recorded on the device.
+- Logout, tenant change, invalid session, and confirmed off-duty status stop unauthorized tracking.
+
+### Foreground and background use
+
+If your organization uses foreground-only duty location, Watchman collects location while the app is open and you are clocked in.
+
+If your organization uses background Active-Duty Location, Watchman may collect location while the app is minimized or the device is locked, but only during that authorized active assignment. Android shows a persistent notification while that service is running.
+
+On Android 11 and later, **Allow all the time** is granted in system settings. Watchman explains this before requesting the setting. You may decline. Clock-in and unrelated Watchman functions remain available.
+
+The iOS public-store binary uses foreground location only. It does not request Always location and does not start a background location task, even if the organization setting is background duty location.
+
+### Who receives location
+
+Authorized supervisors and tenant administrators in your organization may view operational location for duty verification, Live Map awareness, and safety review, according to their permissions. ESCT Holding Inc. does not sell location data.
+
+### Denial and missing evidence
+
+If you deny location, Watchman records that location evidence is missing. Denial does not by itself prevent an otherwise authorized clock-in.
+
+### Location retention and sharing
+
+Location events are retained with the related time and operational records for as long as needed for operations, audit, legal, employment, insurance, and contractual requirements, subject to tenant configuration and applicable law.
+
 ## 3. How We Use Information
 
 ESCT Holding Inc. uses information to:
@@ -38,6 +79,8 @@ ESCT Holding Inc. uses information to:
 ## 4. Platform-Specific Privacy Notice
 
 Watchman Operations handles field activity and supervisory records. Legal acceptance must be required before staff can clock in, file reports, scan checkpoints, upload media, or view assigned posts.
+
+Location collection, including Android background Active-Duty Location when your organization enables it, is limited to an accepted clocked-in assignment as described in Section 2.
 
 ## 5. Tenant and Organizational Accounts
 
@@ -83,6 +126,8 @@ ESCT Holding Inc. will investigate suspected security incidents and provide lega
 
 Depending on the product, tenant configuration, and applicable law, users may request access, correction, deletion, export, restriction, or support relating to their information. Organizational users may need to direct requests through their tenant administrator.
 
+You may deny or later revoke location permission in device settings. Revoking permission stops Watchman from collecting new location. You may request access, correction, or deletion of location records through your tenant administrator, subject to legal and operational retention duties.
+
 ## 12. Children
 
 Watchman Operations is not intended for children under 13. Tenant administrators must not knowingly authorize child-directed use unless a separate child-privacy review and written legal approval have been completed.
@@ -105,7 +150,7 @@ Security: security@watchmanbyesct.com
 1. Create a public route for this document at `/legal/watchman-operations/privacy` or `/privacy/watchman-operations`.
 2. Add footer links to Privacy Policy, Terms of Service, and EULA on public product pages, login pages, install screens, and account settings.
 3. Store this document as `privacy.md` in `legal/watchman-operations/privacy.md` or the product repository equivalent.
-4. Display the version `watchman-operations-privacy-v1.0` and effective date in the UI.
+4. Display the version `watchman-operations-privacy-v1.1` and effective date in the UI.
 5. Require users to accept the current Privacy Policy before first login, app installation, shift clock-in, report submission, media upload, or location tracking activation.
 6. Record acceptance in a `legal_acceptances` table with user ID, tenant ID, product name, policy version, accepted timestamp, IP address, user agent, and acceptance source.
 7. Do not overwrite prior acceptance records. Create a new record for each version acceptance.
